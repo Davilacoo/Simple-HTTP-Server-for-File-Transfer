@@ -1,0 +1,10 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Shared uploaded files
+shared/*
+
+# OS generated files
+.DS_Store
+Thumbs.db
